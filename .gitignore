@@ -4,4 +4,15 @@ node_modules/
 coverage/
 .codebase-memory/
 .superpowers/
-docs/superpowers/
+
+# docs/: solo se versionan los .md técnicos. Todo lo demás y las carpetas
+# de material del cliente quedan en local
+/docs/**
+!/docs/**/
+!/docs/**/*.md
+/docs/cliente/
+/docs/propuestas/
+/docs/reuniones/
+/docs/assets/
+/docs/entregas/
+/docs/superpowers/
